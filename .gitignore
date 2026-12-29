@@ -1,4 +1,57 @@
+# --- Dependencias ---
 node_modules/
+.pnp
+.pnp.js
+.yarn/
+
+# --- Build / cache do Wrangler ---
 .wrangler/
+dist/
+build/
+.cache/
+*.tsbuildinfo
+
+# --- Segredos e variaveis locais (NUNCA commitar) ---
 .dev.vars
+.dev.vars.*
+.env
+.env.*
+!.env.example
+.vars
+
+# --- Credenciais de service account / chaves privadas ---
+*firebase-adminsdk*.json
+*-adminsdk-*.json
+serviceAccount*.json
+service-account*.json
+*credentials*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# --- Logs ---
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+wrangler.log
+
+# --- Sistema operacional ---
 .DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Editores ---
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# --- Instaladores e arquivos grandes ---
+*.msi
+*.exe
+*.zip
+*.7z
