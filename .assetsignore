@@ -1,0 +1,14 @@
+# Nao publique estes arquivos como assets estaticos
+src/
+node_modules/
+.git/
+.wrangler/
+.dev.vars*
+wrangler.jsonc
+wrangler.toml
+package.json
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+README.md
+.assetsignore
