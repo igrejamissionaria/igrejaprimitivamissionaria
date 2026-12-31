@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 500" width="1600" height="500" role="img" aria-label="Igreja Primitiva Missionária">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#20090b"/>
+      <stop offset="0.5" stop-color="#4d1a1c"/>
+      <stop offset="1" stop-color="#7a2e2e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.18" r="0.7">
+      <stop offset="0" stop-color="#f7dca6" stop-opacity="0.5"/>
+      <stop offset="0.55" stop-color="#f7dca6" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#f7dca6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdf0cf"/>
+      <stop offset="0.45" stop-color="#e8c684"/>
+      <stop offset="1" stop-color="#c69a52"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="500" fill="url(#sky)"/>
+  <rect width="1600" height="500" fill="url(#glow)"/>
+
+  <g opacity="0.16" fill="#ffe9bd">
+    <polygon points="800,60 812,60 1180,500 1130,500"/>
+    <polygon points="788,60 800,60 470,500 420,500"/>
+    <polygon points="794,60 806,60 940,500 900,500"/>
+    <polygon points="794,60 806,60 660,500 620,500"/>
+    <polygon points="794,60 806,60 1420,500 1360,500"/>
+    <polygon points="794,60 806,60 240,500 180,500"/>
+  </g>
+
+  <g opacity="0.9">
+    <rect x="786" y="118" width="28" height="300" rx="6" fill="url(#gold)"/>
+    <rect x="700" y="206" width="200" height="28" rx="6" fill="url(#gold)"/>
+  </g>
+
+  <g fill="#140507" opacity="0.85">
+    <path d="M0 430h1600v70H0z"/>
+    <path d="M120 430v-70l70-52 70 52v70z"/>
+    <path d="M1340 430v-70l70-52 70 52v70z"/>
+    <path d="M250 430v-46l46-34 46 34v46z"/>
+    <path d="M1258 430v-46l46-34 46 34v46z"/>
+    <path d="M600 430v-96l60-44 60 44v96z"/>
+    <path d="M880 430v-96l60-44 60 44v96z"/>
+  </g>
+
+  <rect width="1600" height="500" fill="url(#fade)"/>
+</svg>

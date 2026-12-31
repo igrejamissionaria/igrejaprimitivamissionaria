@@ -1,7 +1,9 @@
 # Nao publique estes arquivos como assets estaticos
+worker.js
 src/
 node_modules/
 .git/
+.gitignore
 .wrangler/
 .dev.vars*
 wrangler.jsonc
@@ -10,5 +12,7 @@ package.json
 package-lock.json
 pnpm-lock.yaml
 yarn.lock
+bun.lock
+bun.lockb
 README.md
 .assetsignore

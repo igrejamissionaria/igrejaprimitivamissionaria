@@ -5,78 +5,824 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Igreja Primitiva Missionária</title>
   <meta name="description" content="Igreja Primitiva Missionária — fé, comunhão e missão." />
+  <meta name="theme-color" content="#7a2e2e" />
+  <link rel="icon" href="/cabecalho.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+
   <header class="site-header">
-    <div class="wrap">
-      <a class="brand" href="/">Igreja Primitiva Missionária</a>
-      <nav>
-        <a href="#sobre">Sobre</a>
-        <a href="#cultos">Cultos</a>
-        <a href="#contato">Contato</a>
+    <div class="wrap bar">
+      <a class="brand" href="#/inicio">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">Igreja Primitiva Missionária</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="menu" class="menu" aria-label="Menu principal">
+        <a href="#/inicio" data-route="inicio">Início</a>
+        <a href="#/igrejas" data-route="igrejas">Cadastre sua igreja</a>
+        <a href="#/ministerios" data-route="ministerios">Cadastre seu ministério</a>
+        <a href="#/galerias" data-route="galerias">Galerias de mídia</a>
+        <a href="#/postagens" data-route="postagens">Postagens ministeriais</a>
+        <a href="/noticias">Notícias</a>
+        <a href="#/painel" data-route="painel">Painel da liderança</a>
       </nav>
     </div>
   </header>
 
-  <main>
-    <section class="hero">
-      <div class="wrap">
-        <h1>Igreja Primitiva Missionária</h1>
-        <p class="lead">Fé, comunhão e missão — servindo à comunidade em nome de Cristo.</p>
-        <a class="btn" href="#cultos">Ver horários dos cultos</a>
-      </div>
-    </section>
+  <main id="conteudo">
 
-    <section id="sobre" class="section">
-      <div class="wrap">
-        <h2>Sobre nós</h2>
-        <p>
-          Somos uma comunidade cristã comprometida com a Palavra, com o cuidado
-          mútuo e com a missão. Este site está em construção e será atualizado
-          aos poucos — volte em breve para novidades.
-        </p>
+    <section data-view="inicio">
+      <div class="hero">
+        <img class="hero-img" src="/cabecalho.svg" alt="Igreja Primitiva Missionária" />
+        <div class="hero-text wrap">
+          <h1>Igreja Primitiva Missionária</h1>
+          <p class="lead">Fé, comunhão e missão — servindo à comunidade em nome de Cristo.</p>
+          <div class="btn-row">
+            <a class="btn" href="#/igrejas">Cadastre sua igreja</a>
+            <a class="btn btn-outline" href="#/ministerios">Cadastre seu ministério</a>
+          </div>
+        </div>
       </div>
-    </section>
 
-    <section id="cultos" class="section alt">
-      <div class="wrap">
-        <h2>Cultos</h2>
-        <ul class="schedule">
-          <li><strong>Domingo</strong> — Escola Bíblica 9h · Culto 18h</li>
-          <li><strong>Quarta-feira</strong> — Culto de ensino 19h30</li>
-          <li><strong>Sexta-feira</strong> — Culto de oração 19h30</li>
-        </ul>
+      <div class="section">
+        <div class="wrap">
+          <h2>Cadastros abertos</h2>
+          <p>Qualquer pessoa pode enviar o cadastro. Não precisa de login.</p>
+          <div class="cards">
+            <a class="card link-card" href="#/igrejas"><h3>Cadastre sua igreja</h3><p>Registre sua igreja, pastor, cidade e contato.</p></a>
+            <a class="card link-card" href="#/ministerios"><h3>Cadastre seu ministério</h3><p>Registre o ministério e crie seu acesso.</p></a>
+            <a class="card link-card" href="#/galerias"><h3>Galerias de mídia</h3><p>Fotos e vídeos dos cultos e encontros.</p></a>
+            <a class="card link-card" href="#/postagens"><h3>Postagens ministeriais</h3><p>Comunicados e reflexões dos ministérios.</p></a>
+          </div>
+        </div>
       </div>
-    </section>
 
-    <section id="contato" class="section">
-      <div class="wrap">
-        <h2>Contato</h2>
-        <p>Fale com a gente pelo WhatsApp ou por e-mail — respondemos o mais breve possível.</p>
-        <div class="btn-row">
-          <a class="btn" href="https://wa.me/5566997199595?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Igreja%20Primitiva%20Mission%C3%A1ria."
-             target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.2-1.3c1.4.8 3.1 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3C4 15 3.6 13.5 3.6 12 3.6 7.4 7.4 3.6 12 3.6S20.4 7.4 20.4 12 16.6 20.2 12 20.2z"/><path d="M17.5 14.4c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.6.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 1.9 3 4.7 4.1 2.3.9 2.8.8 3.3.7.5-.1 1.6-.7 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.2-.2-.2-.5-.4z"/></svg>
-            WhatsApp
-          </a>
-          <a class="btn btn-outline" href="mailto:contato@igrejaprimitivamissionaria.com.br?subject=Contato%20pelo%20site">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
-            Enviar e-mail
-          </a>
+      <div class="section alt">
+        <div class="wrap">
+          <h2>Cultos</h2>
+          <ul class="schedule">
+            <li><strong>Domingo</strong> — Escola Bíblica 9h · Culto 18h</li>
+            <li><strong>Quarta-feira</strong> — Culto de ensino 19h30</li>
+            <li><strong>Sexta-feira</strong> — Culto de oração 19h30</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="wrap">
+          <h2>Contato</h2>
+          <p>Fale com a gente pelo WhatsApp ou por e-mail.</p>
+          <div class="btn-row">
+            <a class="btn" href="https://wa.me/5566997199595?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Igreja%20Primitiva%20Mission%C3%A1ria." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            <a class="btn btn-outline" href="mailto:contato@igrejaprimitivamissionaria.com.br?subject=Contato%20pelo%20site">Enviar e-mail</a>
+          </div>
         </div>
       </div>
     </section>
+
+    <section data-view="igrejas" hidden>
+      <div class="page-banner">
+        <img src="/cabecalho.svg" alt="" aria-hidden="true" />
+        <div class="wrap"><h1>Cadastre sua igreja</h1></div>
+      </div>
+      <div class="section">
+        <div class="wrap">
+          <p class="lead-left">Preencha os dados da sua igreja. Os cadastros são de uso interno da liderança — não ficam visíveis para os visitantes do site.</p>
+          <form id="form-igreja" class="form" novalidate>
+            <div class="field">
+              <label for="i-nome">Nome da igreja *</label>
+              <input id="i-nome" name="nome" type="text" required maxlength="140" placeholder="Ex.: Igreja Primitiva Missionária — Centro" />
+            </div>
+            <div class="field">
+              <label for="i-pastor">Pastor / responsável</label>
+              <input id="i-pastor" name="pastor" type="text" maxlength="120" placeholder="Nome do pastor" />
+            </div>
+            <div class="grid-2">
+              <div class="field">
+                <label for="i-cep">CEP</label>
+                <input id="i-cep" name="cep" type="text" inputmode="numeric" maxlength="9" placeholder="00000-000" autocomplete="postal-code" />
+                <small class="hint" id="cep-status">Digite o CEP para preencher endereço, bairro e cidade.</small>
+              </div>
+              <div class="field">
+                <label for="i-cidade">Cidade / UF</label>
+                <input id="i-cidade" name="cidade" type="text" maxlength="120" placeholder="Ex.: Cuiabá / MT" />
+              </div>
+            </div>
+            <div class="grid-2">
+              <div class="field">
+                <label for="i-endereco">Rua / endereço</label>
+                <input id="i-endereco" name="endereco" type="text" maxlength="200" placeholder="Rua, avenida..." />
+              </div>
+              <div class="field">
+                <label for="i-bairro">Bairro</label>
+                <input id="i-bairro" name="bairro" type="text" maxlength="120" placeholder="Bairro" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="i-numero">Número / complemento</label>
+              <input id="i-numero" name="numero" type="text" maxlength="60" placeholder="Ex.: 123, sala 2" />
+            </div>
+            <div class="grid-2">
+              <div class="field">
+                <label for="i-telefone">WhatsApp / telefone</label>
+                <input id="i-telefone" name="telefone" type="tel" maxlength="40" placeholder="(66) 99999-9999" />
+              </div>
+              <div class="field">
+                <label for="i-email">E-mail</label>
+                <input id="i-email" name="email" type="email" maxlength="160" placeholder="igreja@exemplo.com" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="i-site">Site ou rede social</label>
+              <input id="i-site" name="site" type="url" maxlength="300" placeholder="https://..." />
+            </div>
+            <div class="field">
+              <label for="i-descricao">Sobre a igreja</label>
+              <textarea id="i-descricao" name="descricao" rows="4" maxlength="1200" placeholder="Conte um pouco sobre a igreja, horários e como participar."></textarea>
+            </div>
+            <div class="btn-row"><button class="btn" type="submit">Cadastrar igreja</button></div>
+            <p class="form-msg" id="msg-igreja" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section data-view="ministerios" hidden>
+      <div class="page-banner">
+        <img src="/cabecalho.svg" alt="" aria-hidden="true" />
+        <div class="wrap"><h1>Cadastre seu ministério</h1></div>
+      </div>
+      <div class="section">
+        <div class="wrap">
+          <p class="lead-left">Registre o ministério que você lidera e crie seu acesso para consultar e atualizar o cadastro depois. Os dados são de uso interno da liderança.</p>
+          <form id="form-ministerio" class="form" novalidate>
+            <div class="field">
+              <label for="m-nome">Nome do ministério *</label>
+              <input id="m-nome" name="nome" type="text" required maxlength="120" placeholder="Ex.: Ministério de Louvor" />
+            </div>
+            <div class="grid-2">
+              <div class="field">
+                <label for="m-lider">Líder responsável *</label>
+                <input id="m-lider" name="lider" type="text" required maxlength="120" placeholder="Nome completo" />
+              </div>
+              <div class="field">
+                <label for="m-igreja">Igreja</label>
+                <input id="m-igreja" name="igreja" type="text" maxlength="140" placeholder="A que igreja pertence" />
+              </div>
+            </div>
+            <div class="grid-2">
+              <div class="field">
+                <label for="m-email">E-mail</label>
+                <input id="m-email" name="email" type="email" maxlength="160" placeholder="voce@exemplo.com" />
+              </div>
+              <div class="field">
+                <label for="m-telefone">WhatsApp / telefone</label>
+                <input id="m-telefone" name="telefone" type="tel" maxlength="40" placeholder="(66) 99999-9999" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="m-encontros">Dias e horários de encontro</label>
+              <input id="m-encontros" name="encontros" type="text" maxlength="160" placeholder="Ex.: Sábados, 19h" />
+            </div>
+            <div class="field">
+              <label for="m-descricao">Descrição do ministério</label>
+              <textarea id="m-descricao" name="descricao" rows="4" maxlength="1200" placeholder="O que o ministério faz e como participar."></textarea>
+            </div>
+
+            <h3 style="font-size:1rem;margin:1.5rem 0 .25rem">Seu acesso</h3>
+            <p class="hint" style="margin:0 0 .75rem">Crie um login e uma senha para consultar e atualizar este cadastro depois.</p>
+            <div class="grid-2">
+              <div class="field">
+                <label for="m-login">Login</label>
+                <input id="m-login" name="login" type="text" maxlength="40" placeholder="ex.: louvor" autocomplete="username" />
+              </div>
+              <div class="field">
+                <label for="m-senha">Senha</label>
+                <input id="m-senha" name="senha" type="password" maxlength="60" placeholder="mínimo 6 caracteres" autocomplete="new-password" />
+              </div>
+            </div>
+
+            <div class="btn-row"><button class="btn" type="submit">Cadastrar ministério</button></div>
+            <p class="form-msg" id="msg-ministerio" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section data-view="galerias" hidden>
+      <div class="page-banner">
+        <img src="/cabecalho.svg" alt="" aria-hidden="true" />
+        <div class="wrap"><h1>Galerias de mídia</h1></div>
+      </div>
+      <div class="section">
+        <div class="wrap">
+          <h2>Álbuns</h2>
+          <div id="lista-galerias" class="gallery"><p class="empty">Carregando…</p></div>
+        </div>
+      </div>
+      <div class="section alt">
+        <div class="wrap">
+          <h2>Adicionar uma galeria</h2>
+          <p class="lead-left">Cole o link do álbum (Google Fotos, Drive, YouTube, etc.) e uma imagem de capa.</p>
+          <form id="form-galeria" class="form" novalidate>
+            <div class="field">
+              <label for="g-titulo">Título da galeria *</label>
+              <input id="g-titulo" name="titulo" type="text" required maxlength="120" placeholder="Ex.: Acampamento 2026" />
+            </div>
+            <div class="field">
+              <label for="g-link">Link do álbum *</label>
+              <input id="g-link" name="link" type="url" required maxlength="400" placeholder="https://..." />
+            </div>
+            <div class="field">
+              <label for="g-capa">URL da imagem de capa</label>
+              <input id="g-capa" name="capa" type="url" maxlength="400" placeholder="https://.../foto.jpg" />
+            </div>
+            <div class="field">
+              <label for="g-descricao">Descrição</label>
+              <textarea id="g-descricao" name="descricao" rows="3" maxlength="600" placeholder="Um resumo do que tem no álbum."></textarea>
+            </div>
+            <div class="btn-row"><button class="btn" type="submit">Adicionar galeria</button></div>
+            <p class="form-msg" id="msg-galeria" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section data-view="postagens" hidden>
+      <div class="page-banner">
+        <img src="/cabecalho.svg" alt="" aria-hidden="true" />
+        <div class="wrap"><h1>Postagens ministeriais</h1></div>
+      </div>
+      <div class="section">
+        <div class="wrap">
+          <p class="lead-left">Comunicados e reflexões publicados pelos ministérios. Área aberta a todos — somente leitura.</p>
+          <div id="lista-postagens" class="posts"><p class="empty">Carregando…</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section data-view="minha-conta" hidden>
+      <div class="page-banner">
+        <img src="/cabecalho.svg" alt="" aria-hidden="true" />
+        <div class="wrap"><h1>Acesso do ministério</h1></div>
+      </div>
+      <div class="section">
+        <div class="wrap">
+          <div id="conta-login" class="form">
+            <p class="lead-left" style="margin-top:0">Entre com o login e a senha que você criou no cadastro. Você poderá ver e atualizar apenas o cadastro do seu ministério.</p>
+            <div class="field">
+              <label for="conta-user">Login</label>
+              <input id="conta-user" type="text" autocomplete="username" placeholder="login do ministério" />
+            </div>
+            <div class="field">
+              <label for="conta-senha">Senha</label>
+              <input id="conta-senha" type="password" autocomplete="current-password" placeholder="sua senha" />
+            </div>
+            <div class="btn-row"><button class="btn" type="button" id="conta-entrar">Entrar</button></div>
+            <p class="form-msg" id="conta-msg" role="status" aria-live="polite"></p>
+          </div>
+
+          <div id="conta-area" hidden>
+            <div class="admin-row">
+              <h3 id="conta-titulo"></h3>
+              <button class="btn btn-outline" type="button" id="conta-sair">Sair</button>
+            </div>
+            <form id="form-conta" class="form" novalidate>
+              <div class="field">
+                <label for="c-nome">Nome do ministério *</label>
+                <input id="c-nome" name="nome" type="text" required maxlength="120" />
+              </div>
+              <div class="grid-2">
+                <div class="field">
+                  <label for="c-lider">Líder responsável *</label>
+                  <input id="c-lider" name="lider" type="text" required maxlength="120" />
+                </div>
+                <div class="field">
+                  <label for="c-igreja">Igreja</label>
+                  <input id="c-igreja" name="igreja" type="text" maxlength="140" />
+                </div>
+              </div>
+              <div class="grid-2">
+                <div class="field">
+                  <label for="c-email">E-mail</label>
+                  <input id="c-email" name="email" type="email" maxlength="160" />
+                </div>
+                <div class="field">
+                  <label for="c-telefone">WhatsApp / telefone</label>
+                  <input id="c-telefone" name="telefone" type="tel" maxlength="40" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="c-encontros">Dias e horários de encontro</label>
+                <input id="c-encontros" name="encontros" type="text" maxlength="160" />
+              </div>
+              <div class="field">
+                <label for="c-descricao">Descrição do ministério</label>
+                <textarea id="c-descricao" name="descricao" rows="4" maxlength="1200"></textarea>
+              </div>
+              <div class="btn-row"><button class="btn" type="submit">Salvar alterações</button></div>
+              <p class="form-msg" id="conta-form-msg" role="status" aria-live="polite"></p>
+            </form>
+            <p class="hint">Campos já preenchidos não podem ser apagados. Para excluir o cadastro, fale com a liderança.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section data-view="painel" hidden>
+      <div class="page-banner">
+        <img src="/cabecalho.svg" alt="" aria-hidden="true" />
+        <div class="wrap"><h1>Painel da liderança</h1></div>
+      </div>
+      <div class="section">
+        <div class="wrap">
+          <div id="painel-login" class="form">
+            <p class="lead-left" style="margin-top:0">Área restrita. Entre com a senha de administrador para ver, editar e excluir todos os cadastros, galerias e postagens.</p>
+            <div class="field">
+              <label for="painel-pw">Senha de administrador</label>
+              <input id="painel-pw" type="password" autocomplete="current-password" placeholder="Digite a senha" />
+            </div>
+            <div class="btn-row"><button class="btn" type="button" id="painel-entrar">Entrar</button></div>
+            <p class="form-msg" id="painel-msg" role="status" aria-live="polite"></p>
+          </div>
+
+          <div id="painel-area" hidden>
+            <div class="admin-row">
+              <div class="tabs" id="painel-tabs">
+                <button type="button" data-ptab="igrejas" class="on">Igrejas</button>
+                <button type="button" data-ptab="ministerios">Ministérios</button>
+                <button type="button" data-ptab="galerias">Galerias</button>
+                <button type="button" data-ptab="postagens">Postagens</button>
+              </div>
+              <button class="btn btn-outline" type="button" id="painel-sair">Sair</button>
+            </div>
+            <div id="painel-editor" hidden></div>
+            <div data-ppanel="igrejas">
+              <div class="admin-row"><h3 id="painel-count-igrejas"></h3><button class="btn" type="button" data-pnew="igrejas">Nova igreja</button></div>
+              <div id="painel-list-igrejas" class="cards"></div>
+            </div>
+            <div data-ppanel="ministerios" hidden>
+              <div class="admin-row"><h3 id="painel-count-ministerios"></h3><button class="btn" type="button" data-pnew="ministerios">Novo ministério</button></div>
+              <div id="painel-list-ministerios" class="cards"></div>
+            </div>
+            <div data-ppanel="galerias" hidden>
+              <div class="admin-row"><h3 id="painel-count-galerias"></h3><button class="btn" type="button" data-pnew="galerias">Nova galeria</button></div>
+              <div id="painel-list-galerias" class="cards"></div>
+            </div>
+            <div data-ppanel="postagens" hidden>
+              <div class="admin-row"><h3 id="painel-count-postagens"></h3><button class="btn" type="button" data-pnew="postagens">Nova postagem</button></div>
+              <div id="painel-list-postagens" class="cards"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
       <p>&copy; <span id="ano"></span> Igreja Primitiva Missionária. Todos os direitos reservados.</p>
+      <p class="admin-link"><a href="#/minha-conta">Acesso do ministério</a> · <a href="#/painel">Painel da liderança</a></p>
     </div>
   </footer>
 
   <script>
-    document.getElementById('ano').textContent = new Date().getFullYear();
+    (function () {
+      "use strict";
+      var $ = function (s, r) { return (r || document).querySelector(s); };
+      var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+      function esc(v) {
+        return String(v == null ? "" : v).replace(/[&<>"']/g, function (c) {
+          return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+        });
+      }
+      function api(p, o) {
+        return fetch("/api/" + p, o).then(function (r) {
+          return r.json().catch(function () { return {}; }).then(function (d) {
+            if (!r.ok) throw new Error(d.error || ("HTTP " + r.status));
+            return d;
+          });
+        });
+      }
+      function fmtDate(v) {
+        if (!v) return "";
+        var d = new Date(v);
+        return isNaN(d.getTime()) ? "" : d.toLocaleDateString("pt-BR", { day: "2-digit", month: "long", year: "numeric" });
+      }
+
+      var toggle = $(".menu-toggle"), menu = $("#menu");
+      toggle.addEventListener("click", function () {
+        var open = menu.classList.toggle("open");
+        toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+      menu.addEventListener("click", function (e) {
+        if (e.target.tagName === "A") { menu.classList.remove("open"); toggle.setAttribute("aria-expanded", "false"); }
+      });
+
+      /* ---------- CEP ---------- */
+      var cepInput = $("#i-cep");
+      var cepStatus = $("#cep-status");
+      var cepTimer = null;
+      function onlyDigits(v) { return String(v || "").replace(/\D/g, ""); }
+      function maskCep(v) {
+        var d = onlyDigits(v).slice(0, 8);
+        return d.length > 5 ? d.slice(0, 5) + "-" + d.slice(5) : d;
+      }
+      function buscarCep() {
+        var cep = onlyDigits(cepInput.value);
+        if (cep.length !== 8) { if (cepStatus) { cepStatus.textContent = "Digite os 8 números do CEP."; cepStatus.className = "hint"; } return; }
+        if (cepStatus) { cepStatus.textContent = "Buscando endereço…"; cepStatus.className = "hint"; }
+        fetch("https://viacep.com.br/ws/" + cep + "/json/")
+          .then(function (r) { return r.json(); })
+          .then(function (d) {
+            if (!d || d.erro) { if (cepStatus) { cepStatus.textContent = "CEP não encontrado. Preencha manualmente."; cepStatus.className = "hint error"; } return; }
+            if (d.logradouro) $("#i-endereco").value = d.logradouro;
+            if (d.bairro) $("#i-bairro").value = d.bairro;
+            if (d.localidade) $("#i-cidade").value = d.localidade + (d.uf ? " / " + d.uf : "");
+            if (cepStatus) { cepStatus.textContent = "Endereço preenchido automaticamente."; cepStatus.className = "hint ok"; }
+            var num = $("#i-numero"); if (num) num.focus();
+          })
+          .catch(function () { if (cepStatus) { cepStatus.textContent = "Não foi possível buscar o CEP. Preencha manualmente."; cepStatus.className = "hint error"; } });
+      }
+      if (cepInput) {
+        cepInput.addEventListener("input", function () {
+          cepInput.value = maskCep(cepInput.value);
+          clearTimeout(cepTimer);
+          if (onlyDigits(cepInput.value).length === 8) cepTimer = setTimeout(buscarCep, 400);
+        });
+        cepInput.addEventListener("blur", function () { if (onlyDigits(cepInput.value).length === 8) buscarCep(); });
+      }
+
+      /* ---------- acesso do ministerio ---------- */
+      var contaToken = sessionStorage.getItem("contaToken") || "";
+
+      function contaFetch(method, body) {
+        var opts = { method: method, headers: { authorization: "Bearer " + contaToken } };
+        if (body) { opts.headers["Content-Type"] = "application/json"; opts.body = JSON.stringify(body); }
+        return fetch("/api/minha-conta", opts).then(function (r) {
+          return r.json().catch(function () { return {}; }).then(function (d) {
+            if (!r.ok) throw new Error(d.error || ("HTTP " + r.status));
+            return d;
+          });
+        });
+      }
+
+      function contaShow(on) {
+        $("#conta-login").hidden = on;
+        $("#conta-area").hidden = !on;
+      }
+
+      function contaFill(item) {
+        $("#conta-titulo").textContent = item.nome || "Meu ministério";
+        ["nome", "lider", "igreja", "email", "telefone", "encontros", "descricao"].forEach(function (k) {
+          var el = $("#c-" + k);
+          if (el) el.value = item[k] || "";
+        });
+      }
+
+      function contaLoad() {
+        return contaFetch("GET").then(function (d) {
+          contaShow(true);
+          contaFill(d.item || {});
+        }).catch(function () {
+          contaToken = "";
+          sessionStorage.removeItem("contaToken");
+          contaShow(false);
+        });
+      }
+
+      $("#conta-entrar").addEventListener("click", function () {
+        var login = $("#conta-user").value.trim();
+        var senha = $("#conta-senha").value;
+        var msg = $("#conta-msg");
+        if (!login || !senha) { msg.textContent = "Informe login e senha."; msg.className = "form-msg error"; return; }
+        msg.textContent = "Verificando…"; msg.className = "form-msg";
+        fetch("/api/entrar", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ login: login, senha: senha })
+        }).then(function (r) {
+          return r.json().catch(function () { return {}; }).then(function (d) {
+            if (!r.ok) throw new Error(d.error || ("HTTP " + r.status));
+            return d;
+          });
+        }).then(function (d) {
+          contaToken = d.token;
+          sessionStorage.setItem("contaToken", d.token);
+          msg.textContent = "";
+          $("#conta-senha").value = "";
+          contaLoad();
+        }).catch(function (e) {
+          msg.textContent = "Não foi possível entrar: " + e.message;
+          msg.className = "form-msg error";
+        });
+      });
+
+      $("#conta-senha").addEventListener("keydown", function (e) { if (e.key === "Enter") $("#conta-entrar").click(); });
+
+      $("#conta-sair").addEventListener("click", function () {
+        contaToken = "";
+        sessionStorage.removeItem("contaToken");
+        contaShow(false);
+        $("#conta-user").value = "";
+        $("#conta-senha").value = "";
+      });
+
+      $("#form-conta").addEventListener("submit", function (e) {
+        e.preventDefault();
+        var form = e.currentTarget;
+        var msg = $("#conta-form-msg");
+        var data = {};
+        new FormData(form).forEach(function (v, k) { if (String(v).trim()) data[k] = String(v).trim(); });
+        if (!data.nome || !data.lider) {
+          msg.textContent = "Nome do ministério e líder são obrigatórios.";
+          msg.className = "form-msg error";
+          return;
+        }
+        var btn = form.querySelector('button[type="submit"]');
+        btn.disabled = true;
+        msg.textContent = "Salvando…"; msg.className = "form-msg";
+        contaFetch("PUT", data).then(function (d) {
+          msg.textContent = "Alterações salvas.";
+          msg.className = "form-msg ok";
+          contaFill(d.item || {});
+        }).catch(function (err) {
+          msg.textContent = "Não foi possível salvar: " + err.message;
+          msg.className = "form-msg error";
+        }).then(function () { btn.disabled = false; });
+      });
+
+      /* ---------- painel da lideranca ---------- */
+      var adminPw = sessionStorage.getItem("adminPw") || "";
+      var SPEC = {
+        igrejas: [["nome","Nome da igreja",1],["pastor","Pastor / responsável"],["cep","CEP"],["cidade","Cidade / UF"],["endereco","Rua / endereço"],["bairro","Bairro"],["numero","Número / complemento"],["telefone","Telefone"],["email","E-mail"],["site","Site"],["descricao","Descrição","area"],["observacoes","Observações da liderança","area"]],
+        ministerios: [["nome","Nome do ministério",1],["lider","Líder responsável",1],["igreja","Igreja"],["email","E-mail"],["telefone","Telefone"],["encontros","Encontros"],["descricao","Descrição","area"],["observacoes","Observações da liderança","area"],["login","Login de acesso"],["senha","Senha de acesso (vazio = manter)"]],
+        galerias: [["titulo","Título",1],["link","Link do álbum",1],["capa","URL da capa"],["descricao","Descrição","area"]],
+        postagens: [["titulo","Título",1],["autor","Autor / ministério"],["resumo","Resumo"],["conteudo","Conteúdo","area"]]
+      };
+      var cache = {};
+      var editing = null;
+
+      function adminApi(path, opts) {
+        opts = opts || {};
+        opts.headers = Object.assign({ "x-admin-password": adminPw }, opts.headers || {});
+        return fetch("/api/admin" + path, opts).then(function (r) {
+          return r.json().catch(function () { return {}; }).then(function (d) {
+            if (!r.ok) throw new Error(d.error || ("HTTP " + r.status));
+            return d;
+          });
+        });
+      }
+
+      function painelShow(on) {
+        $("#painel-login").hidden = on;
+        $("#painel-area").hidden = !on;
+      }
+
+      function painelLoad(col) {
+        return adminApi("/" + col).then(function (d) {
+          cache[col] = d.items || [];
+          painelRender(col);
+        }).catch(function (e) {
+          var box = $("#painel-list-" + col);
+          if (box) box.innerHTML = '<p class="empty">Erro: ' + esc(e.message) + "</p>";
+        });
+      }
+
+      function painelRender(col) {
+        var box = $("#painel-list-" + col);
+        var count = $("#painel-count-" + col);
+        var items = cache[col] || [];
+        if (count) count.textContent = items.length + (items.length === 1 ? " cadastro" : " cadastros");
+        if (!items.length) { box.innerHTML = '<p class="empty">Nada cadastrado ainda.</p>'; return; }
+        box.innerHTML = items.map(function (it) {
+          var title = it.titulo || it.nome || "(sem título)";
+          var sub = it.autor || it.pastor || it.lider || it.link || "";
+          var extra = it.resumo || it.cidade || it.descricao || "";
+          var obs = it.observacoes ? "Obs: " + it.observacoes : "";
+          var login = it.login ? "Login: " + it.login : "";
+          return '<article class="card"><div class="admin-row" style="margin:0"><div><h3>' + esc(title) + "</h3>" +
+            (sub ? '<p class="meta">' + esc(sub) + "</p>" : "") +
+            (extra ? '<p class="meta">' + esc(extra) + "</p>" : "") +
+            (obs ? '<p class="meta"><strong>' + esc(obs) + "</strong></p>" : "") +
+            (login ? '<p class="meta">' + esc(login) + "</p>" : "") +
+            '</div><div class="acts">' +
+            '<button class="mini" type="button" data-pedit="' + col + '" data-id="' + esc(it.id) + '">Editar</button>' +
+            '<button class="del" type="button" data-pdel="' + col + '" data-id="' + esc(it.id) + '">Excluir</button>' +
+            "</div></div></article>";
+        }).join("");
+      }
+
+      function openEditor(col, item) {
+        editing = { col: col, id: item ? item.id : null };
+        var fields = SPEC[col] || [];
+        var html = "<h3>" + (item ? "Editar" : "Novo") + "</h3><form id=\"painel-form\" class=\"form\" style=\"max-width:none\">";
+        fields.forEach(function (f) {
+          var val = item && item[f[0]] ? String(item[f[0]]) : "";
+          html += '<div class="field"><label for="pf-' + f[0] + '">' + f[1] + (f[2] === 1 ? " *" : "") + "</label>";
+          html += f[2] === "area"
+            ? '<textarea id="pf-' + f[0] + '" name="' + f[0] + '" rows="4">' + esc(val) + "</textarea>"
+            : '<input id="pf-' + f[0] + '" name="' + f[0] + '" type="text" value="' + esc(val) + '">';
+          html += "</div>";
+        });
+        html += '<div class="btn-row"><button class="btn" type="submit">' + (item ? "Salvar alterações" : "Criar") + "</button>";
+        html += '<button class="btn btn-outline" type="button" id="painel-cancelar">Cancelar</button></div>';
+        html += '<p class="form-msg" id="painel-form-msg"></p></form>';
+        var box = $("#painel-editor");
+        box.innerHTML = html;
+        box.hidden = false;
+        $("#painel-cancelar").addEventListener("click", function () { box.hidden = true; editing = null; });
+        $("#painel-form").addEventListener("submit", saveEditor);
+        box.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+
+      function saveEditor(e) {
+        e.preventDefault();
+        var f = e.currentTarget;
+        var msg = $("#painel-form-msg");
+        var data = {};
+        new FormData(f).forEach(function (v, k) { if (String(v).trim()) data[k] = String(v).trim(); });
+        var btn = f.querySelector('button[type="submit"]');
+        btn.disabled = true;
+        msg.textContent = "Salvando…"; msg.className = "form-msg";
+        var col = editing.col;
+        var url = "/" + col + (editing.id ? "/" + editing.id : "");
+        adminApi(url, { method: editing.id ? "PUT" : "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) })
+          .then(function () {
+            msg.textContent = "Salvo."; msg.className = "form-msg ok";
+            $("#painel-editor").hidden = true;
+            editing = null;
+            painelLoad(col);
+          })
+          .catch(function (err) { msg.textContent = "Erro: " + err.message; msg.className = "form-msg error"; })
+          .then(function () { btn.disabled = false; });
+      }
+
+      function painelEnter() {
+        var pw = $("#painel-pw").value;
+        var msg = $("#painel-msg");
+        if (!pw) { msg.textContent = "Digite a senha."; msg.className = "form-msg error"; return; }
+        msg.textContent = "Verificando…"; msg.className = "form-msg";
+        fetch("/api/admin/session", { headers: { "x-admin-password": pw } })
+          .then(function (r) { if (!r.ok) throw new Error("senha incorreta"); return r.json(); })
+          .then(function () {
+            adminPw = pw;
+            sessionStorage.setItem("adminPw", pw);
+            msg.textContent = "";
+            $("#painel-pw").value = "";
+            painelShow(true);
+            ["igrejas", "ministerios", "galerias", "postagens"].forEach(painelLoad);
+          })
+          .catch(function () { msg.textContent = "Senha incorreta."; msg.className = "form-msg error"; });
+      }
+
+      $("#painel-entrar").addEventListener("click", painelEnter);
+      $("#painel-pw").addEventListener("keydown", function (e) { if (e.key === "Enter") painelEnter(); });
+      $("#painel-sair").addEventListener("click", function () {
+        adminPw = "";
+        sessionStorage.removeItem("adminPw");
+        cache = {};
+        $("#painel-editor").hidden = true;
+        painelShow(false);
+      });
+
+      document.addEventListener("click", function (e) {
+        var tab = e.target.closest("[data-ptab]");
+        if (tab) {
+          $$("#painel-tabs button").forEach(function (b) { b.classList.remove("on"); });
+          tab.classList.add("on");
+          var name = tab.getAttribute("data-ptab");
+          $$("[data-ppanel]").forEach(function (p) { p.hidden = p.getAttribute("data-ppanel") !== name; });
+          return;
+        }
+        var nw = e.target.closest("[data-pnew]");
+        if (nw) { openEditor(nw.getAttribute("data-pnew"), null); return; }
+        var ed = e.target.closest("[data-pedit]");
+        if (ed) {
+          var col = ed.getAttribute("data-pedit"), id = ed.getAttribute("data-id");
+          var item = (cache[col] || []).filter(function (x) { return x.id === id; })[0];
+          openEditor(col, item);
+          return;
+        }
+        var del = e.target.closest("[data-pdel]");
+        if (del) {
+          var c = del.getAttribute("data-pdel"), i = del.getAttribute("data-id");
+          if (!confirm("Excluir este item? Não dá para desfazer.")) return;
+          adminApi("/" + c + "/" + i, { method: "DELETE" })
+            .then(function () { painelLoad(c); })
+            .catch(function (err) { alert("Erro ao excluir: " + err.message); });
+        }
+      });
+
+      /* ---------- rotas ---------- */
+      var TITLES = {
+        inicio: "Igreja Primitiva Missionária",
+        igrejas: "Cadastre sua igreja — Igreja Primitiva Missionária",
+        ministerios: "Cadastre seu ministério — Igreja Primitiva Missionária",
+        galerias: "Galerias de mídia — Igreja Primitiva Missionária",
+        postagens: "Postagens ministeriais — Igreja Primitiva Missionária",
+        "minha-conta": "Acesso do ministério — Igreja Primitiva Missionária",
+        painel: "Painel da liderança — Igreja Primitiva Missionária"
+      };
+
+      function route() {
+        var name = location.hash.replace(/^#\/?/, "").split("?")[0] || "inicio";
+        if (!$('[data-view="' + name + '"]')) name = "inicio";
+        $$("[data-view]").forEach(function (v) { v.hidden = v.getAttribute("data-view") !== name; });
+        $$(".menu a").forEach(function (a) { a.classList.toggle("active", a.getAttribute("data-route") === name); });
+        document.title = TITLES[name] || TITLES.inicio;
+        window.scrollTo(0, 0);
+
+        if (name === "minha-conta") {
+          if (contaToken) contaLoad(); else contaShow(false);
+        }
+        if (name === "painel") {
+          if (adminPw) {
+            painelShow(true);
+            ["igrejas", "ministerios", "galerias", "postagens"].forEach(painelLoad);
+          } else {
+            painelShow(false);
+          }
+        }
+        if (name === "galerias") loadGalerias();
+        if (name === "postagens") loadPostagens();
+      }
+
+      function loadGalerias() {
+        var box = $("#lista-galerias");
+        api("galerias?limit=200").then(function (d) {
+          var items = d.items || [];
+          if (!items.length) { box.innerHTML = '<p class="empty">Nenhuma galeria publicada ainda.</p>'; return; }
+          box.innerHTML = items.map(function (g) {
+            var capa = g.capa ? '<img class="gallery-cover" src="' + esc(g.capa) + '" alt="" loading="lazy" />'
+                              : '<div class="gallery-cover placeholder" aria-hidden="true"></div>';
+            return '<a class="gallery-item" href="' + esc(g.link || "#/galerias") + '" target="_blank" rel="noopener noreferrer">' + capa +
+              '<div class="gallery-body"><h3>' + esc(g.titulo || "Galeria") + "</h3>" +
+              (g.descricao ? "<p>" + esc(g.descricao) + "</p>" : "") + "</div></a>";
+          }).join("");
+        }).catch(function (e) { box.innerHTML = '<p class="empty">Não foi possível carregar. (' + esc(e.message) + ")</p>"; });
+      }
+
+      function loadPostagens() {
+        var box = $("#lista-postagens");
+        api("postagens?limit=200").then(function (d) {
+          var items = d.items || [];
+          if (!items.length) { box.innerHTML = '<p class="empty">Nenhuma postagem publicada ainda.</p>'; return; }
+          box.innerHTML = items.map(function (p) {
+            var when = fmtDate(p.criadoEm || p.data);
+            return '<article class="post"><h2>' + esc(p.titulo || "Postagem") + "</h2>" +
+              '<p class="meta">' + (p.autor ? esc(p.autor) : "Ministério") + (when ? " · " + esc(when) : "") + "</p>" +
+              (p.resumo ? '<p class="post-resumo">' + esc(p.resumo) + "</p>" : "") +
+              (p.conteudo ? "<p>" + esc(p.conteudo).replace(/\n/g, "<br>") + "</p>" : "") + "</article>";
+          }).join("");
+        }).catch(function (e) { box.innerHTML = '<p class="empty">Não foi possível carregar. (' + esc(e.message) + ")</p>"; });
+      }
+
+      function wire(formId, msgId, col, required, okText, after) {
+        var form = $("#" + formId);
+        if (!form) return;
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          var msg = $("#" + msgId);
+          var data = {};
+          new FormData(form).forEach(function (v, k) { if (String(v).trim()) data[k] = String(v).trim(); });
+          for (var i = 0; i < required.length; i++) {
+            if (!data[required[i]]) { msg.textContent = "Preencha os campos obrigatórios."; msg.className = "form-msg error"; return; }
+          }
+          if (col === "ministerios" && (data.login || data.senha)) {
+            if (!data.login || !data.senha) { msg.textContent = "Para criar o acesso, preencha login e senha juntos."; msg.className = "form-msg error"; return; }
+            if (data.senha.length < 6) { msg.textContent = "A senha precisa ter ao menos 6 caracteres."; msg.className = "form-msg error"; return; }
+          }
+          var btn = form.querySelector('button[type="submit"]');
+          btn.disabled = true;
+          msg.textContent = "Enviando…"; msg.className = "form-msg";
+          api(col, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) })
+            .then(function () {
+              form.reset();
+              if (cepStatus) { cepStatus.textContent = "Digite o CEP para preencher endereço, bairro e cidade."; cepStatus.className = "hint"; }
+              msg.textContent = okText; msg.className = "form-msg ok";
+              if (after) after();
+              if (adminPw) painelLoad(col);
+            })
+            .catch(function (err) { msg.textContent = "Não foi possível enviar: " + err.message; msg.className = "form-msg error"; })
+            .then(function () { btn.disabled = false; });
+        });
+      }
+
+      wire("form-igreja", "msg-igreja", "igrejas", ["nome"], "Cadastro enviado com sucesso. Os dados ficam visíveis apenas para a liderança.", null);
+      wire("form-ministerio", "msg-ministerio", "ministerios", ["nome", "lider"], "Cadastro enviado. Guarde seu login e senha para acessar depois em Acesso do ministério.", null);
+      wire("form-galeria", "msg-galeria", "galerias", ["titulo", "link"], "Galeria adicionada.", loadGalerias);
+
+      $("#ano").textContent = new Date().getFullYear();
+      window.addEventListener("hashchange", route);
+      route();
+    })();
   </script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"c3dd37fdbb394b70ad900739236e0391","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
